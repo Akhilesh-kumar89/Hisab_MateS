@@ -3,7 +3,7 @@ import axios from 'axios';
 export const TOKEN_KEY = 'udhaar_token';
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'https://hisabmate-3ec4.onrender.com/api',
+  baseURL: import.meta.env.VITE_API_URL || 'https://hisab-mates.onrender.com/api',
 });
 
 api.interceptors.request.use((config) => {
